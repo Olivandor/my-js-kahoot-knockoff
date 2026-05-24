@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="main.css">
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body style="margin: 0px;">
+<div id="questioneer"><!---this div is the entire questin screen-->
+
+    <div id="questions">
+     <p id="question_display"></p>   
+</div >
+
+<div id="buttons">
+    <div id="top_btn">
+        <button type="button" id="btn1" class="answer_btn" onclick="btn_pressed=1;answer_selector()"></button>
+        <button type="button" id="btn2" class="answer_btn" onclick="btn_pressed=2;answer_selector()"></button>
+        <button type="button" id="btn3" class="answer_btn" onclick="btn_pressed=3;answer_selector()"></button>
+    </div>
+    <div id="bottom_btn">
+        <button type="button" id="btn4" class="answer_btn" onclick="btn_pressed=4;answer_selector()"></button>
+        <button type="button" id="btn5" class="answer_btn" onclick="btn_pressed=5;answer_selector()"></button>
+    </div>
+    <div>
+        <button type="button" id="strtbtn" class="answer_btn" onclick="quiz_start()">click to start quiz</button>
+    </div>
+</div>
+
+</div>
+<script src="qstr.js"></script>
+
+<!--this tag starts out as display none and will be shown later -->
+<div id="none" class="none">
+    <p id="ending_text">congratulations! you've finished the quiz! <br>good job getting over half the answers right!<br> 
+    your sccore is: 0</p>
+    <p>you can reload the site if you wish to try again</p>
+</div>
+</body>
+</html>
